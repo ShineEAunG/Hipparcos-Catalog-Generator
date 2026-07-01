@@ -4,12 +4,12 @@ This tool converts the Hipparcos source catalog into binary files used by the st
 
 ## Input
 
-- `hip_main.dat`(
+- `hip_main.dat`from this source (https://cdsarc.cds.unistra.fr/viz-bin/cat/I/239)
 
 ## Output
 
 - `hip_catalog_mag6.bin`
-- `hip_pair_mag6.bin`(https://cdsarc.cds.unistra.fr/viz-bin/cat/I/239)
+- `hip_pair_mag6.bin`
 
 ## Notes
 
